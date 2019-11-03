@@ -1,1 +1,2 @@
-Planificación: https://drive.google.com/open?id=1DE_1MmCD4X4e2vzXqQxk-UBIX_Ek3kWnQpGI_Kx2Uvk
+Planificación (v.1.0): https://drive.google.com/open?id=1trHP8LwZPDEYK01CCEOpdPzqu0MCq6eQ
+Planificación (v.1.1): https://drive.google.com/open?id=1LdwqL0EcULdDeZlLKKA9rgA5JbMeFQ7p
