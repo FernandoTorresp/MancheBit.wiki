@@ -14,3 +14,9 @@ Se ha optado a hacer una nueva versión de la planificación en la que todos los
 _______________________________________________________________________
 
 **Planificación-Versión v.1.2**
+
+https://drive.google.com/file/d/1MFmqayQCzoUf9MetzdBJdf4_MFFsP64q/view?usp=sharing
+
+_Cambios realizados:_ 
+La nueva versión se basa principalmente en el cambio del reparto de tareas. Se ha hecho un reparto equitativo en función del desempeño de cada componente. 
+A partir de ahora se seguirá dicha planificación. 
