@@ -8,3 +8,5 @@ https://drive.google.com/open?id=1LdwqL0EcULdDeZlLKKA9rgA5JbMeFQ7p
 
 Cambios realizados: 
 Se ha optado a hacer una nueva versión de la planificación en la que todos los componentes del grupo pueden participar en las iteraciones. Se ha llegado a dicha conclusión debido a que el reparto de tareas ha sido considerado injusto y no equitativo. Además, contábamos con dificultad de horarios. 
+
+_______________________________________________________________________
