@@ -19,4 +19,5 @@ https://drive.google.com/file/d/1MFmqayQCzoUf9MetzdBJdf4_MFFsP64q/view?usp=shari
 
 _Cambios realizados:_ 
 La nueva versión se basa principalmente en el cambio del reparto de tareas. Se ha hecho un reparto equitativo en función del desempeño de cada componente. 
-A partir de ahora se seguirá dicha planificación. 
+A partir de ahora se seguirá dicha planificación.
+Se han modificado los diagramas hechos con versiones anteriores (CDU1 y CDU2).
