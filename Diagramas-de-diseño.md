@@ -14,3 +14,5 @@ _Diagrama de clases de diseño 1.1:_
 https://drive.google.com/open?id=1C9OggaADA_6qr8ksfibM-2P7-XfYIeXR
 
 _Cambios realizados:_ Se ha modificado el diagrama de clases de diseño moviendo la case Agente_DAO a Persistencia. Además, se han añadido atributos y métodos a las clases. 
+
+_________________________________________________________________
