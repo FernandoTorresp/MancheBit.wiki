@@ -21,3 +21,5 @@ https://drive.google.com/open?id=18fedFqFKYMQGc_pK3ZWY1IfIGOtgxHfc
 
 _Diagrama de análisis de comunicación 1.1 (Escenario alternativo):_   
 https://drive.google.com/open?id=1vNO8oBZTdeq1Gs64ZHgoM6MNliR4hA98
+
+_______________________________________________________________________
