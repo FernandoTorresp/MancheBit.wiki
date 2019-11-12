@@ -15,9 +15,9 @@ _______________________________________________________________________
 
 **Planificación-Versión v.1.2**
 
-https://drive.google.com/file/d/1MFmqayQCzoUf9MetzdBJdf4_MFFsP64q/view?usp=sharing
+https://drive.google.com/open?id=1JeTCrWnDstCGR1V8YS5yVfC2fKDhfCJM
 
 _Cambios realizados:_ 
-La nueva versión se basa principalmente en el cambio del reparto de tareas. Se ha hecho un reparto equitativo en función del desempeño de cada componente. 
+La nueva versión se basa principalmente en el cambio del reparto de tareas. Se ha hecho un reparto equitativo en función del desempeño de cada componente. Refleja mejor esa "flexibilidad" que aportaba la versión 1.1
 A partir de ahora se seguirá dicha planificación.
 Se han modificado los diagramas hechos con versiones anteriores (CDU1 y CDU2).
