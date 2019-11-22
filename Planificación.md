@@ -16,7 +16,7 @@ _______________________________________________________________________
 
 **Planificación-Versión v.1.2**
 
-https://drive.google.com/open?id=1GHrrT-6zo7pH2HgwwLj1b6T6dcYqwgLa
+https://drive.google.com/open?id=1HUJK2tgDsXPItNiw3mYpsa9gW1U1r-eO
 
 _Cambios realizados:_ 
 La nueva versión se basa principalmente en el cambio del reparto de tareas. Se ha hecho un reparto equitativo en función del desempeño de cada componente. Refleja mejor esa "flexibilidad" que aportaba la versión 1.1 y además puede considerarse más "real". Se ven pues reflejados los verdaderos cambios a partir de la tercera iteración.
