@@ -42,5 +42,15 @@ https://drive.google.com/open?id=1_JT9c6YUpQm8b4bFs22sLCLklo2CVbHE
 _Diagrama de análisis de comunicación 1.3 (Escenario principal):_
 https://drive.google.com/open?id=1pIuQzOh_BuYw9FceB2ehhl9OrbEXPCDK
 
-_Diagrama de análisis de comunicación 1.0 (Escenario alternativo):_
+_Diagrama de análisis de comunicación 1.3 (Escenario alternativo):_
 https://drive.google.com/open?id=1pIuQzOh_BuYw9FceB2ehhl9OrbEXPCDK
+
+_______________________________________________________________________
+
+**CDU5**
+
+_Diagrama de clases de análisis 1.4:_
+https://drive.google.com/open?id=1nuw8nRHqmJZgCp__vNI-pxfXyCrVEtKG
+
+_Diagrama de análisis de comunicación 1.4 (Escenario principal):_
+https://drive.google.com/open?id=1zJngDw92NQJDZ70V9KiSwxkQmPu2leB_
