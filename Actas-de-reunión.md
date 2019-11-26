@@ -24,4 +24,3 @@ ___________________________________________________________________
 
 **ACTA DE REUNIÓN (18/11/19):**
 
-https://drive.google.com/open?id=1QqGJNmQsNlY4zBVfKb8mLwvVp-SEEmTG 
