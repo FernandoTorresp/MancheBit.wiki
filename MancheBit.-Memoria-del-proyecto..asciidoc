@@ -1,0 +1,20 @@
+A continuación, se expone en línea temporal, desde el inicio hasta el fin, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, actas y commits.
+
+La primera reunión de grupo se produce el día 07/10/19 y se realizó el acta correspondiente:
+
+https://drive.google.com/open?id=1EhfHPpHclo9MZKDJxNSkS9JlnYV7qVPq
+
+Como punto destacable, comienza el diseño de nuestra página web:
+
+https://sites.google.com/view/www-manchebit-es/home
+
+La siguiente semana vuelve a producirse otra nueva reunión, el 14/10/19, donde quedó completado el diseño base de la web y se realizaron ciertas pruebas de archivos en nuestro repositorio GitHub. Además, quedó leído el enunciado proporcionado por los profesores:
+
+https://drive.google.com/open?id=1UhJ6QNiItc8ca0pNOZch3kAgibV4tCaO
+
+
+ 
+ 
+ 
+ 
+ 
