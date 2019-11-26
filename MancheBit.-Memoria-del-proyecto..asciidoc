@@ -133,7 +133,7 @@ PD: Vuelve a existir un error humano al nombrar este commit. No es "Iteración 3
 
 *ITERACIÓN 5*
 
-Última iteración en Construcción que trata el CDU 5. Se asignan tareas mediante GitHub:
+Última iteración en Construcción que trata el CDU 5. A la hora de implementar, se hace de forma incorrecta (no existe una rama específica, queda "master" afectada), por lo que se solventa deshaciendo lo propio y volviendo a crearlo ya en su lugar correspondiente. Por supuesto, se genera un commit en esta acción. Como siempre, asignación de tareas mediante GitHub:
 
 Diagrama de clases de análisis 1.4: https://drive.google.com/open?id=1nuw8nRHqmJZgCp__vNI-pxfXyCrVEtKG
 
@@ -144,6 +144,10 @@ https://drive.google.com/open?id=1V5TDGcyw7Bxl5QBKBvUoqq96au0Oeho_
 
 _Diagrama de interacción de diseño 1.4:_
 https://drive.google.com/open?id=1TMxbTVswyL4SmUqfEa537mxJPQkvigsc
+
+Commit error de implementación:
+
+https://github.com/FernandoTorresp/MancheBit/commit/ae9f6b4c75bad47c99d41d194749f294fe5dc87f
 
 Commit implementación (Rama Iteracion_5):
 
