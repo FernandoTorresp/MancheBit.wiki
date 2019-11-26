@@ -1,6 +1,6 @@
 Bienvenido:
 
-A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, actas, commits y explicaciones pertinentes. Como extra, una conclusión reflexiva.
+A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, VP, actas, commits y explicaciones pertinentes. Como extra, una conclusión reflexiva.
 
 *EL INICIO*
 
@@ -64,7 +64,10 @@ https://drive.google.com/drive/folders/1CAwsOUl3ouJPA5TCwCUcbdbiBoAdyNAY
 Commit implementación (Rama Iteracion_1):
 
 https://github.com/FernandoTorresp/MancheBit/commit/be17e3ae505b5b8561aa14d3e701193a61e21184
- 
+
+VP (v.1.0.0): https://drive.google.com/open?id=1JDac6VwkRausXfY8H93n9gfGJKjIXnwb 
+
+VP (v.1.0.1): https://drive.google.com/open?id=16BSthVIodFvlD8-L2oAIQBs7zj1kx69S
  
 *ITERACIÓN 2*
 
@@ -87,6 +90,8 @@ Commit implementación (Rama Iteracion_2):
 
 https://github.com/FernandoTorresp/MancheBit/commit/09044d11138294df6cbaf8ef16879158396b71c4
 
+VP (v.1.1): https://drive.google.com/open?id=1ihhU5-IOfCoHTNzH80aiQTkj1e7DAQKx
+
 *ITERACIÓN 3*
 
 Comienza el día 10/11/19 y se produce un cambio importante al inicio: La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Por supuesto, se produce la asignación de tareas mediante GitHub:
@@ -106,6 +111,8 @@ Commit implementación (Rama Iteracion_3):
 https://github.com/FernandoTorresp/MancheBit/commit/2b01f71889556a4b8b6dc033a9f8c297daad2439
 
 PD: Aunque puede leerse CDU 3, es incorrecto (error humano). La iteración 3 corresponde al CDU 4, tal y como exige la planificación. No aparece el nombre del autor del commit por causas desconocidas, aclarado queda que fue Fernando (Rec. 1)
+
+VP (v.1.2): https://drive.google.com/open?id=1BvlbBSZb5b1fJcgXHuoX3djEcU0x8paH
 
 *ITERACIÓN 4*
 
@@ -131,6 +138,8 @@ https://github.com/FernandoTorresp/MancheBit/commit/f5404445575049e8ff4aafcdf690
 
 PD: Vuelve a existir un error humano al nombrar este commit. No es "Iteración 3", si no "Iteración 4"
 
+VP (v.1.3): https://drive.google.com/open?id=1AMyFmBvTb4HKRjw0eWAT-la8cBLJhn-b
+
 *ITERACIÓN 5*
 
 Última iteración en Construcción que trata el CDU 5. A la hora de implementar, se hace de forma incorrecta (no existe una rama específica, queda "master" afectada), por lo que se solventa deshaciendo lo propio y volviendo a crearlo ya en su lugar correspondiente. Por supuesto, se genera un commit en esta acción. Como siempre, asignación de tareas mediante GitHub:
@@ -152,3 +161,5 @@ https://github.com/FernandoTorresp/MancheBit/commit/ae9f6b4c75bad47c99d41d194749
 Commit implementación (Rama Iteracion_5):
 
 https://github.com/FernandoTorresp/MancheBit/commit/49a282273324066f1654a028acb78bcbcb6e8d6c
+
+VP (v.1.4): https://drive.google.com/open?id=1zc9gTVAuFZbLGK8qSSMX1kDtj34vyv5b
