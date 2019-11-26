@@ -1,6 +1,6 @@
 Bienvenido:
 
-A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, actas, commits y explicaciones.
+A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, actas, commits y explicaciones pertinentes. Como extra, una conclusión reflexiva.
 
 *EL INICIO*
 
@@ -89,7 +89,7 @@ https://github.com/FernandoTorresp/MancheBit/commit/09044d11138294df6cbaf8ef1687
 
 *ITERACIÓN 3*
 
-Se produce un cambio importante al inicio de esta iteración. La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Por supuesto, se produce la asignación de tareas mediante GitHub:
+Comienza el día 10/11/19 y se produce un cambio importante al inicio: La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Por supuesto, se produce la asignación de tareas mediante GitHub:
 
 Planificación (v.1.2): https://drive.google.com/open?id=1HUJK2tgDsXPItNiw3mYpsa9gW1U1r-eO
 
@@ -121,3 +121,30 @@ Diagrama de clases de diseño 1.3: https://drive.google.com/open?id=1C7IsrRiuHsp
 
 Diagrama de interacción de diseño 1.3: https://drive.google.com/open?id=1edWmZGG4SSkVqeVoTLSNv8NuFqW95QxV
 
+Commit Maven (Rama Maven_Correccion):
+
+https://github.com/FernandoTorresp/MancheBit/commit/714c5d7b3d61d4adbf97121de366208731ab05d8
+
+Commit implementación (Rama Iteracion_4):
+
+https://github.com/FernandoTorresp/MancheBit/commit/f5404445575049e8ff4aafcdf6900e11ff747fc9
+
+PD: Vuelve a existir un error humano al nombrar este commit. No es "Iteración 3", si no "Iteración 4"
+
+*ITERACIÓN 5*
+
+Última iteración en Construcción que trata el CDU 5. Se asignan tareas mediante GitHub:
+
+Diagrama de clases de análisis 1.4: https://drive.google.com/open?id=1nuw8nRHqmJZgCp__vNI-pxfXyCrVEtKG
+
+Diagrama de análisis de comunicación 1.4 (Escenario principal): https://drive.google.com/open?id=1zJngDw92NQJDZ70V9KiSwxkQmPu2leB_
+
+_Diagrama de clases de diseño 1.4:_ 
+https://drive.google.com/open?id=1V5TDGcyw7Bxl5QBKBvUoqq96au0Oeho_
+
+_Diagrama de interacción de diseño 1.4:_
+https://drive.google.com/open?id=1TMxbTVswyL4SmUqfEa537mxJPQkvigsc
+
+Commit implementación (Rama Iteracion_5):
+
+https://github.com/FernandoTorresp/MancheBit/commit/49a282273324066f1654a028acb78bcbcb6e8d6c
