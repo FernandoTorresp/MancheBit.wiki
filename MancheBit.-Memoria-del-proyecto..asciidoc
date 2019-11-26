@@ -68,7 +68,7 @@ https://github.com/FernandoTorresp/MancheBit/commit/be17e3ae505b5b8561aa14d3e701
  
 *ITERACIÓN 2*
 
-El día 4/11/19 comienza esta segunda iteración, correspondiente al CDU 2 según la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub:
+El día 4/11/19 comienza esta segunda iteración, correspondiente al CDU 2 según la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub. La iteración transcurre con total normalidad:
 
 Diagrama de clases de análisis 1.1:
 https://drive.google.com/open?id=1IFc-YTfjgD0LXKeEUNvHi2HEb1Ny1QkO
@@ -109,4 +109,15 @@ PD: Aunque puede leerse CDU 3, es incorrecto (error humano). La iteración 3 cor
 
 *ITERACIÓN 4*
 
-En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado. Por tanto, existe un commit extra donde incluímos múltiples módulos. 
+En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado. Por tanto, existe un commit extra donde incluímos múltiples módulos. Por supuesto, quedaron resueltas ciertas dependencias en la operación, las cuales se producen entre módulos. Por supuesto, no se obviaron el resto de quehaceres:
+
+Diagrama de clases de análisis 1.3: https://drive.google.com/open?id=1_JT9c6YUpQm8b4bFs22sLCLklo2CVbHE
+
+Diagrama de análisis de comunicación 1.3 (Escenario principal): https://drive.google.com/open?id=1pIuQzOh_BuYw9FceB2ehhl9OrbEXPCDK
+
+Diagrama de análisis de comunicación 1.3 (Escenario alternativo): https://drive.google.com/open?id=1pIuQzOh_BuYw9FceB2ehhl9OrbEXPCDK
+
+Diagrama de clases de diseño 1.3: https://drive.google.com/open?id=1C7IsrRiuHspC1S905VTHpqZP2oqAHsph
+
+Diagrama de interacción de diseño 1.3: https://drive.google.com/open?id=1edWmZGG4SSkVqeVoTLSNv8NuFqW95QxV
+
