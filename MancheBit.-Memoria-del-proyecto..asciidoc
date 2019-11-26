@@ -31,6 +31,7 @@ El día 29 de octubre comenzaría la fase de Inicio. Queda definido un primer di
 https://drive.google.com/open?id=1w7agZgVXM7MHFN_1Vr0zZwvT-VKr53bL 
 
 *ITERACIÓN 1*
+
 El día 1 de noviembre comienza la fase de Elaboración. Se crea una nueva versión de planificación (v.1.1), pues consideramos que, puntualmente, un miembro del equipo pudiera suplir a otro en una tarea muy específica. Se da el caso entre Javier y Víctor con implementación (como se podrá apreciar). En ese espacio de tiempo quedan creados los diagramas de análisis y diseño, junto a una posterior codificación.
 
 Planificación (v.1.1): https://drive.google.com/drive/folders/1Bg-tzKg8DYIiRF1DeC7UJsK6MdQLOB0n
