@@ -172,4 +172,4 @@ VP (v.1.4): https://drive.google.com/open?id=1zc9gTVAuFZbLGK8qSSMX1kDtj34vyv5b
 
 *ITERACIÓN 6*
 
-Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El día 26/11/19 se produce una reunión de equipo donde se comienza esta memoria de proyecto. Se comienza a trabajar en el apartado de "calidad" también
+Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El día 26/11/19 se produce una reunión de equipo donde se comienza esta memoria de proyecto. Se comienza a trabajar en el apartado de "calidad".
