@@ -35,8 +35,8 @@ https://drive.google.com/open?id=1edWmZGG4SSkVqeVoTLSNv8NuFqW95QxV
 _________________________________________________________________
 CDU 5
 
-_Diagrama de clases de diseño 1.3:_ 
+_Diagrama de clases de diseño 1.4:_ 
 https://drive.google.com/open?id=1V5TDGcyw7Bxl5QBKBvUoqq96au0Oeho_
 
-_Diagrama de interacción de diseño 1.3:_
+_Diagrama de interacción de diseño 1.4:_
 https://drive.google.com/open?id=1TMxbTVswyL4SmUqfEa537mxJPQkvigsc
