@@ -22,10 +22,6 @@ https://drive.google.com/open?id=1QqGJNmQsNlY4zBVfKb8mLwvVp-SEEmTG
 
 ___________________________________________________________________
 
-**ACTA DE REUNIÓN (28/10/19):**
-
-___________________________________________________________________
-
 **ACTA DE REUNIÓN (18/11/19):**
 
 https://drive.google.com/open?id=1QqGJNmQsNlY4zBVfKb8mLwvVp-SEEmTG 
