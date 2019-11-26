@@ -26,6 +26,8 @@ Una vez llegados a este punto, acordamos una primera versión de nuestra planifi
 
 https://drive.google.com/drive/folders/1Bg-tzKg8DYIiRF1DeC7UJsK6MdQLOB0n
 
+*ITERACIÓN 0*
+
 El día 29 de octubre comenzaría la fase de Inicio. Queda definido un primer diagrama (v.1.0) de casos de uso:
 
 https://drive.google.com/open?id=1w7agZgVXM7MHFN_1Vr0zZwvT-VKr53bL 
@@ -62,7 +64,7 @@ https://github.com/FernandoTorresp/MancheBit/commit/be17e3ae505b5b8561aa14d3e701
  
 *ITERACIÓN 2*
 
-El día 4 comienza esta segunda iteración, correspondiente al CDU 2. Se sigue la nombrada (v.1.1) de nuestra planificación, asignándose tareas mediante GitHub:
+El día 4 comienza esta segunda iteración, correspondiente al CDU 2. Se sigue la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub:
 
 Diagrama de clases de análisis 1.1:
 https://drive.google.com/open?id=1IFc-YTfjgD0LXKeEUNvHi2HEb1Ny1QkO
@@ -82,3 +84,21 @@ Commit implementación:
 https://github.com/FernandoTorresp/MancheBit/commit/09044d11138294df6cbaf8ef16879158396b71c4
 
 *ITERACIÓN 3*
+
+Se produce un cambio importante al inicio de esta iteración. La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Asignación de tareas mediante GitHub:
+
+Planificación (v.1.2): https://drive.google.com/open?id=1HUJK2tgDsXPItNiw3mYpsa9gW1U1r-eO
+
+Diagrama de clases de análisis 1.2: https://drive.google.com/open?id=1_JT9c6YUpQm8b4bFs22sLCLklo2CVbHE
+
+Diagrama de análisis de comunicación 1.2 (Escenario principal): https://drive.google.com/open?id=1Mv3ZTEv27ODhHg6QsN-MNKoSxcbK-mcg
+
+Diagrama de clases de diseño 1.2: https://drive.google.com/open?id=1bbjgqOLn7inHz8z3oa53xI8xkbB6Idwv
+
+Diagrama de interacción de diseño 1.2: https://drive.google.com/open?id=1Yg_u8Fo2kZPzuNB9y9w99yNn1zh7i_oS
+
+Commit implementación:
+
+https://github.com/FernandoTorresp/MancheBit/commit/2b01f71889556a4b8b6dc033a9f8c297daad2439
+
+PD: Aunque pone CDU 3, es incorrecto (error humano). La iteración 3 corresponde al CDU 4, tal y como exige la planificación
