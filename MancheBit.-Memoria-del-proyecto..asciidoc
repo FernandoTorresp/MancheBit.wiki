@@ -120,7 +120,9 @@ VP (v.1.2): https://drive.google.com/open?id=1BvlbBSZb5b1fJcgXHuoX3djEcU0x8paH
 
 *ITERACIÓN 4*
 
-En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado. Por tanto, existe un commit extra donde incluímos múltiples módulos. Por supuesto, quedaron resueltas ciertas dependencias en la operación, las cuales se producen entre módulos. Por supuesto, no se obviaron el resto de quehaceres:
+En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado (pos reunión grupal). Por tanto, existe un commit extra donde incluímos múltiples módulos. Por supuesto, quedaron resueltas ciertas dependencias en la operación, las cuales se producen entre módulos. Por supuesto, no se obviaron el resto de quehaceres:
+
+Acta: https://drive.google.com/open?id=1vuNbEeK4qPmXiV0l-rfJooXYQ-9FgCc4
 
 Diagrama de clases de análisis 1.3: https://drive.google.com/open?id=1_JT9c6YUpQm8b4bFs22sLCLklo2CVbHE
 
@@ -167,3 +169,7 @@ Commit implementación (Rama Iteracion_5):
 https://github.com/FernandoTorresp/MancheBit/commit/49a282273324066f1654a028acb78bcbcb6e8d6c
 
 VP (v.1.4): https://drive.google.com/open?id=1zc9gTVAuFZbLGK8qSSMX1kDtj34vyv5b
+
+*ITERACIÓN 6*
+
+Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El día 26/11/19 se produce una reunión de equipo donde se comienza esta memoria de proyecto. Se comienza a trabajar en el apartado de "calidad" también
