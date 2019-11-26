@@ -71,7 +71,11 @@ VP (v.1.0.1): https://drive.google.com/open?id=16BSthVIodFvlD8-L2oAIQBs7zj1kx69S
  
 *ITERACIÓN 2*
 
-El día 4/11/19 comienza esta segunda iteración, correspondiente al CDU 2 según la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub. La iteración transcurre con total normalidad:
+El día 4/11/19 comienza esta segunda iteración, correspondiente al CDU 2 según la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub. Se produce, además, una nueva reunión de grupo donde generamos nuestro primer documento hablando sobre procesos:
+
+Acta: https://drive.google.com/open?id=1jI-dO0ydZzAXW34TjW6COAi_s-ROyimx
+
+Documento de procesos (v.1.0): https://drive.google.com/open?id=16nTcY6Okn-as6j15KP-EGH4Z148edpnXDHn4ZeuGhcU
 
 Diagrama de clases de análisis 1.1:
 https://drive.google.com/open?id=1IFc-YTfjgD0LXKeEUNvHi2HEb1Ny1QkO
