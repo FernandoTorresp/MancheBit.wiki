@@ -74,3 +74,11 @@ Diagrama de análisis de comunicación 1.1 (Escenario alternativo):
 https://drive.google.com/open?id=1vNO8oBZTdeq1Gs64ZHgoM6MNliR4hA98
 
 Diagrama de clases de diseño 1.1: https://drive.google.com/open?id=1C9OggaADA_6qr8ksfibM-2P7-XfYIeXR
+
+Diagrama de interacción de diseño 1.1: https://drive.google.com/open?id=1k9sLh4h2K5ZnNLg6tlM9J9PRY2lMBz28
+
+Commit implementación: 
+
+https://github.com/FernandoTorresp/MancheBit/commit/09044d11138294df6cbaf8ef16879158396b71c4
+
+*ITERACIÓN 3*
