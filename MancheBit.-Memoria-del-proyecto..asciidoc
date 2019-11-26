@@ -16,14 +16,43 @@ El día 18/11/19 queda realizada la especificación de requisitos y un tanteo de
 
 https://drive.google.com/open?id=1_57am0CSYXaA0-MycHVgvurYpuzSi35u 
 
-El lunes 28/10/19 habilitamos un apartado de comentarios en nuestra web. Queda subido el plan económico para el segundo mes:
+El lunes 28/10/19 habilitamos un apartado de comentarios en nuestra web. Queda subido el plan económico para el segundo mes. Se asignan nuevas tareas:
 
 Acta: https://drive.google.com/open?id=1QqGJNmQsNlY4zBVfKb8mLwvVp-SEEmTG 
 
 Plan económico: https://sites.google.com/view/www-manchebit-es/la-empresa/plan-econ%C3%B3mico
 
+Una vez llegados a este punto, acordamos una primera versión de nuestra planificación de proyecto (v.1.0):
+
+https://drive.google.com/drive/folders/1Bg-tzKg8DYIiRF1DeC7UJsK6MdQLOB0n
+
+El día 29 de octubre comenzaría la fase de Inicio. Queda definido un primer diagrama (v.1.0) de casos de uso:
+
+https://drive.google.com/open?id=1w7agZgVXM7MHFN_1Vr0zZwvT-VKr53bL 
  
- 
- 
+El día 1 de noviembre comienza la fase de Elaboración. Se crea una nueva versión de planificación (v.1.1), pues consideramos que, puntualmente, un miembro del equipo pudiera suplir a otro en una tarea muy específica. Se da el caso entre Javier y Víctor con implementación (como se podrá apreciar). En ese espacio de tiempo quedan creados los diagramas de análisis y diseño, junto a una posterior codificación.
+
+Planificación (v.1.1): https://drive.google.com/drive/folders/1Bg-tzKg8DYIiRF1DeC7UJsK6MdQLOB0n
+
+Diagrama de clases de análisis 1.0:
+https://drive.google.com/open?id=14Ard-0h2vl65gGvjGWPuG06YICTQt4dU
+
+Diagrama de análisis de comunicación 1.0 (Escenario principal):
+https://drive.google.com/open?id=1K3xJHloWzQnzdnxdKapF1oQGxvz6Wmdj
+
+Diagrama de análisis de comunicación 1.0 (Escenario alternativo):
+https://drive.google.com/open?id=1io0ciMVRArc0Oq6w3afNVTz-hlgpgKEM
+
+Diagrama de clases de diseño 1.0:
+https://drive.google.com/open?id=1oQgFGuMBdNAMjl-tN9RS4HjxYkPd5cJ8
+
+Diagrama de interacción de diseño 1.0:
+https://drive.google.com/open?id=1Z8eqm2SZM9hcm8dvGnLUtPlQN4Ddicd4
+
+Commit implementación:
+
+https://github.com/FernandoTorresp/MancheBit/commit/be17e3ae505b5b8561aa14d3e701193a61e21184
+
+
  
  
