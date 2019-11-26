@@ -98,9 +98,11 @@ VP (v.1.1): https://drive.google.com/open?id=1ihhU5-IOfCoHTNzH80aiQTkj1e7DAQKx
 
 *ITERACIÓN 3*
 
-Comienza el día 10/11/19 y se produce un cambio importante al inicio: La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Por supuesto, se produce la asignación de tareas mediante GitHub:
+Comienza el día 10/11/19 y se produce un cambio importante al inicio: La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Queda generado un nuevo documento de procesos (v.1.1) mejorando el anterior realizado. Por supuesto, se produce la asignación de tareas mediante GitHub:
 
 Planificación (v.1.2): https://drive.google.com/open?id=1HUJK2tgDsXPItNiw3mYpsa9gW1U1r-eO
+
+Documento de procesos (v.1.1): https://drive.google.com/open?id=1kvztUYnfSp5Q_so75PFNuH0kPiKAXm4T04wyfBvg11c
 
 Diagrama de clases de análisis 1.2: https://drive.google.com/open?id=1_JT9c6YUpQm8b4bFs22sLCLklo2CVbHE
 
