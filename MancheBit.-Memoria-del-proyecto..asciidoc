@@ -1,4 +1,7 @@
-A continuación, se expone en línea temporal, desde el inicio hasta el fin, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, actas y commits.
+Bienvenido:
+
+A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, actas, commits y explicaciones.
+_________________________________________
 
 La primera reunión de grupo se produce el día 07/10/19 y se realizó el acta correspondiente:
 
@@ -34,7 +37,7 @@ https://drive.google.com/open?id=1w7agZgVXM7MHFN_1Vr0zZwvT-VKr53bL
 
 *ITERACIÓN 1*
 
-El día 1 de noviembre comienza la fase de Elaboración. Se crea una nueva versión de planificación (v.1.1), pues consideramos que, puntualmente, un miembro del equipo pudiera suplir a otro en una tarea muy específica. Se da el caso entre Javier y Víctor con implementación (como se podrá apreciar). En ese espacio de tiempo quedan creados los diagramas de análisis y diseño, junto a una posterior codificación. Mediante GitHub, el coordinador asignó tareas:
+El día 1 de noviembre comienza la fase de Elaboración. Se crea una nueva versión de planificación (v.1.1), pues consideramos que, puntualmente, un miembro del equipo pudiera suplir a otro en una tarea muy específica. Se da el caso entre Javier (Rec. 2) y Víctor (Rec. 4) con implementación (como se podrá apreciar). En ese espacio de tiempo quedan creados los diagramas de análisis y diseño, junto a una posterior codificación. Mediante GitHub, el coordinador asignó tareas:
 
 Planificación (v.1.1): https://drive.google.com/drive/folders/1Bg-tzKg8DYIiRF1DeC7UJsK6MdQLOB0n
 
@@ -57,14 +60,14 @@ Se realiza cierto cambio puntual en el diagrama de clases de diseño, creándose
 
 https://drive.google.com/drive/folders/1CAwsOUl3ouJPA5TCwCUcbdbiBoAdyNAY
 
-Commit implementación:
+Commit implementación (Rama Iteracion_1):
 
 https://github.com/FernandoTorresp/MancheBit/commit/be17e3ae505b5b8561aa14d3e701193a61e21184
  
  
 *ITERACIÓN 2*
 
-El día 4 comienza esta segunda iteración, correspondiente al CDU 2. Se sigue la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub:
+El día 4/11/19 comienza esta segunda iteración, correspondiente al CDU 2 según la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub:
 
 Diagrama de clases de análisis 1.1:
 https://drive.google.com/open?id=1IFc-YTfjgD0LXKeEUNvHi2HEb1Ny1QkO
@@ -79,13 +82,13 @@ Diagrama de clases de diseño 1.1: https://drive.google.com/open?id=1C9OggaADA_6
 
 Diagrama de interacción de diseño 1.1: https://drive.google.com/open?id=1k9sLh4h2K5ZnNLg6tlM9J9PRY2lMBz28
 
-Commit implementación: 
+Commit implementación (Rama Iteracion_2): 
 
 https://github.com/FernandoTorresp/MancheBit/commit/09044d11138294df6cbaf8ef16879158396b71c4
 
 *ITERACIÓN 3*
 
-Se produce un cambio importante al inicio de esta iteración. La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Asignación de tareas mediante GitHub:
+Se produce un cambio importante al inicio de esta iteración. La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Por supuesto, se produce la asignación de tareas mediante GitHub:
 
 Planificación (v.1.2): https://drive.google.com/open?id=1HUJK2tgDsXPItNiw3mYpsa9gW1U1r-eO
 
@@ -97,8 +100,12 @@ Diagrama de clases de diseño 1.2: https://drive.google.com/open?id=1bbjgqOLn7in
 
 Diagrama de interacción de diseño 1.2: https://drive.google.com/open?id=1Yg_u8Fo2kZPzuNB9y9w99yNn1zh7i_oS
 
-Commit implementación:
+Commit implementación (Rama Iteracion_3):
 
 https://github.com/FernandoTorresp/MancheBit/commit/2b01f71889556a4b8b6dc033a9f8c297daad2439
 
-PD: Aunque pone CDU 3, es incorrecto (error humano). La iteración 3 corresponde al CDU 4, tal y como exige la planificación
+PD: Aunque puede leerse CDU 3, es incorrecto (error humano). La iteración 3 corresponde al CDU 4, tal y como exige la planificación. No aparece el nombre del autor del commit por causas desconocidas, aclarado queda que fue Fernando (Rec. 1)
+
+*ITERACIÓN 4*
+
+En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado. Por tanto, existe un commit extra donde incluímos múltiples módulos. 
