@@ -122,7 +122,7 @@ VP (v.1.2): https://drive.google.com/open?id=1BvlbBSZb5b1fJcgXHuoX3djEcU0x8paH
 
 *ITERACIÓN 4*
 
-En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado (pos reunión grupal). Por tanto, existe un commit extra donde incluímos múltiples módulos. Por supuesto, quedaron resueltas ciertas dependencias en la operación, las cuales se producen entre módulos. Por supuesto, no se obviaron el resto de quehaceres:
+En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado (pos-reunión grupal). Por tanto, existe un commit extra donde incluímos múltiples módulos. Por supuesto, quedaron resueltas ciertas dependencias en la operación, las cuales se producen entre módulos. Por supuesto, no se obviaron el resto de quehaceres:
 
 Acta: https://drive.google.com/open?id=1vuNbEeK4qPmXiV0l-rfJooXYQ-9FgCc4
 
