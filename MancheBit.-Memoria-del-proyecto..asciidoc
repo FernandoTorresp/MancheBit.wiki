@@ -150,7 +150,7 @@ VP (v.1.3): https://drive.google.com/open?id=1AMyFmBvTb4HKRjw0eWAT-la8cBLJhn-b
 
 *ITERACIÓN 5*
 
-Última iteración en Construcción que trata el CDU 5. A la hora de implementar, se hace de forma incorrecta (no existe una rama específica, queda "master" afectada), por lo que se solventa deshaciendo lo propio y volviendo a crearlo ya en su lugar correspondiente. Por supuesto, se genera un commit en esta acción. Como siempre, asignación de tareas mediante GitHub:
+Última iteración en Construcción, la cual trata el CDU 5. A la hora de implementar, se hace de forma incorrecta (no existe una rama específica, queda "master" afectada), por lo que se solventa deshaciendo lo propio y volviendo a crearlo ya en su lugar correspondiente. Por supuesto, se genera un commit en esta acción. Como siempre, asignación de tareas mediante GitHub:
 
 Diagrama de clases de análisis 1.4: https://drive.google.com/open?id=1nuw8nRHqmJZgCp__vNI-pxfXyCrVEtKG
 
@@ -174,4 +174,21 @@ VP (v.1.4): https://drive.google.com/open?id=1zc9gTVAuFZbLGK8qSSMX1kDtj34vyv5b
 
 *ITERACIÓN 6*
 
-Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El día 26/11/19 se produce una reunión de equipo donde se comienza esta memoria de proyecto. Se comienza a trabajar en el apartado de "calidad".
+Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El día 26/11/19 se produce una reunión de equipo donde se comienza esta memoria de proyecto. Se comienza a trabajar en el apartado de "Calidad". Además, se crea el archivo .jar a partir de toda la codificación realizada, terminando así el conjunto de iteraciones programado el día 28/11/19 sin lugar a retrasos.
+
+Acta: https://drive.google.com/file/d/1uI9ECXZmuB_WaNBmS302LHJvbHlIQnL1/view
+
+
+
+
+
+*ANEXO. REFLEXIONES*
+
+Sobre todo, el hecho de aprender a trabajar de manera correcta ha sido, en parte, un escollo para el grupo. Es la primera vez que se ofrece una visión global de desarrollo de proyectos software en empresa, chocante sin duda en personas inexpertas. 
+
+Sin embargo, hablando más técnicamente, el hecho de haber utilizado PUD como base durante estos meses ha ayudado a seguir un plan a rajatabla, por lo que se ha trabajado rigurosamente y se ha comprendido que necesitamos de cierto orden si queremos buenos resultados a tiempo. Tal vez haya sido, también, la práctica más metódica y controlada hasta la fecha para cada uno de los integrantes.
+
+"Un error es un aprendizaje"
+
+
+FDO: Equipo de trabajo MancheBit (28/11/19)
