@@ -53,6 +53,5 @@ A continuación se procederá a especificar los test que fallaron en el proyecto
 
 ***
 
-[imagen1]: https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing
+imagen1: https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing
 
-***
