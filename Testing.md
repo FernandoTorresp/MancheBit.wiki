@@ -1,0 +1,13 @@
+
+Primero, se ha realizado el mvn site:site y, posteriormente se ha observado en la ruta target/site/index.html el código de testing del proyecto. 
+Aquí se encuentran los enlaces para ver los resultados del Surefire y JaCoCo respectivamente:
+- Surefire: https://drive.google.com/file/d/1QGZlCKmJKGV33xacMG7f8kA7K2AQSELL/view
+- JaCoCo general: https://drive.google.com/file/d/13oR78ST_XH5J6-_uEVjlPxmQrBvt4dqj/view
+- JaCoCo capas model: https://drive.google.com/file/d/1FAQ04Sd1TQFU8BxTQBzmprrzyWg3Eayx/view
+
+Para la realización del Testing, cada integrante del equipo ha realizado las pruebas sobre una clase diferente, creando una clase específica para ello en una rama propia sin modificar nada externo. Cada integrante ha seguido la estrategia que
+ha considerado oportuna:
+- TestCliente.java: https://drive.google.com/file/d/1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4/view
+- TestCredito.java: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view
+- TestDebido.java: https://drive.google.com/file/d/1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8/view
+
