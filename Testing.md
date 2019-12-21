@@ -2,7 +2,8 @@
 Primero, se ha realizado el mvn site:site y, posteriormente se ha observado en la ruta target/site/index.html el código de testing del proyecto. 
 Aquí se encuentran los enlaces para ver los resultados del Surefire y JaCoCo respectivamente:
 - Surefire: https://drive.google.com/file/d/1QGZlCKmJKGV33xacMG7f8kA7K2AQSELL/view
-Como puede apreciarse, se han diseñado 43 test que han sido superados satisfactoriamente. 
+
+Como puede apreciarse, se han diseñado 43 test que han sido superados satisfactoriamente (Success rate 100%).
 De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredito, 6 a TestCuentaN, entre otros (ver _imagen 1_).
 
 - JaCoCo general: https://drive.google.com/file/d/13oR78ST_XH5J6-_uEVjlPxmQrBvt4dqj/view
