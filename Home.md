@@ -170,6 +170,9 @@ Acta: https://drive.google.com/file/d/1uI9ECXZmuB_WaNBmS302LHJvbHlIQnL1/view
 
 Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc04c8a0ec1ac3654c14407edcf47a88843
 
+TESTING
+
+
 ANEXO. REFLEXIONES
 
 Sobre todo, el hecho de aprender a trabajar de manera correcta ha sido, en parte, un escollo para el grupo. Es la primera vez que se ofrece una visión global de desarrollo de proyectos software en empresa, chocante sin duda en personas inexpertas.
