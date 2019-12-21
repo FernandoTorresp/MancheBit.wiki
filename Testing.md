@@ -7,7 +7,7 @@ Aquí se encuentran los enlaces para ver los resultados del Surefire y JaCoCo re
 
 Como puede apreciarse, en la versión con nuestros test se han diseñado 43 test que han sido superados satisfactoriamente (Success rate 100%).
 De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredito, 6 a TestCuentaN, entre otros (ver _imagen 1_).
-En la versión original, sin embargo, solo se han realizado 14 test. 
+En la versión original, sin embargo, solo hay realizado 14 test. 
 
 
 - JaCoCo general versión Testing: https://drive.google.com/file/d/13oR78ST_XH5J6-_uEVjlPxmQrBvt4dqj/view
