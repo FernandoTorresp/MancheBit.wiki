@@ -10,6 +10,9 @@ De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredi
 
 Además, atendiendo al informe de cobertura Jacoco se observa que hemos alcanzado un nivel de cobertura del 83%, cubriendo un 85% el paquete capas.model. 
 
+⇢ edu.uclm.esi.iso2.banco20193capas.model: https://drive.google.com/file/d/1Ey6buhXKS5M-GWR98e5aAs9k2rhz6z9x/view?usp=sharing
+
+
 Para la realización del Testing, cada integrante del equipo ha realizado las pruebas sobre una clase diferente, creando una clase específica para ello en una rama propia sin modificar nada externo. Cada integrante ha seguido la estrategia que
 ha considerado oportuna:
 - TestCliente.java: https://drive.google.com/file/d/1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4/view?usp=sharing
