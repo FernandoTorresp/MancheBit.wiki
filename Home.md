@@ -176,6 +176,10 @@ Estrategia en TestCliente.java (Rama TestVictor)
 
 Link documento: https://drive.google.com/open?id=1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4
 
+Estrategia en TestCredito.java (Rama TestFatima)
+
+Link documento: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
+
 ANEXO. REFLEXIONES
 
 Sobre todo, el hecho de aprender a trabajar de manera correcta ha sido, en parte, un escollo para el grupo. Es la primera vez que se ofrece una visión global de desarrollo de proyectos software en empresa, chocante sin duda en personas inexpertas.
