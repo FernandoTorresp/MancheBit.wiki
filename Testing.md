@@ -9,5 +9,5 @@ Para la realización del Testing, cada integrante del equipo ha realizado las pr
 ha considerado oportuna:
 - TestCliente.java: https://drive.google.com/file/d/1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4/view?usp=sharing
 - TestCredito.java: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
-- TestDebido.java: https://drive.google.com/file/d/1ZUnDv6mJ1C-0oWhewCP2SgQzEfWLqh1o/view?usp=sharing
+- TestDebido.java: https://drive.google.com/file/d/1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8/view?usp=sharing
 - TestCuentaN.java: https://drive.google.com/file/d/1ZUnDv6mJ1C-0oWhewCP2SgQzEfWLqh1o/view?usp=sharing
