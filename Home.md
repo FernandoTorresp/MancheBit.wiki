@@ -175,9 +175,6 @@ Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc
 
 
 
-**_MANTENIMIENTO_**
-
-
 _**ANEXO. REFLEXIONES**_
 
 Sobre todo, el hecho de aprender a trabajar de manera correcta ha sido, en parte, un escollo para el grupo. Es la primera vez que se ofrece una visión global de desarrollo de proyectos software en empresa, chocante sin duda en personas inexpertas.
