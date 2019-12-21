@@ -180,6 +180,9 @@ Jacoco (General): https://drive.google.com/open?id=13oR78ST_XH5J6-_uEVjlPxmQrBvt
 
 Jacoco (Carpeta model): https://drive.google.com/open?id=1FAQ04Sd1TQFU8BxTQBzmprrzyWg3Eayx
 
+Para la realización del Testing, cada integrante del equipo ha realizado las pruebas sobre una clase diferente, creando una clase específica para ello en una rama propia sin modificar nada externo. Cada integrante ha seguido la estrategia que
+ha considerado oportuna:
+
 Estrategia en TestCliente.java (Rama TestVictor)
 
 Link documento: https://drive.google.com/open?id=1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4
