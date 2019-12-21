@@ -25,6 +25,7 @@ ha considerado oportuna:
 - TestCuentaN.java: https://drive.google.com/file/d/1ZUnDv6mJ1C-0oWhewCP2SgQzEfWLqh1o/view?usp=sharing
 
 A continuación se procederá a especificar los test que fallaron en el proyecto Original y la solución propuesta en la versión Testing de forma detallada:
+
 ⇢**TarjetaDebito.java:**
 - TarjetaBloqueadaException: Solucionado con el método testBloqueoDeTarjeta()
 - TokenInvalidoException: Solucionado con el método testTokenInvalido()
