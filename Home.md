@@ -2,7 +2,7 @@ Bienvenido:
 
 A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, VP, actas, commits y explicaciones pertinentes. Como extra, una conclusión reflexiva.
 
-EL INICIO
+_**EL INICIO**_
 
 La primera reunión de grupo se produce el día 07/10/19 y se realizó el acta correspondiente:
 
@@ -30,13 +30,13 @@ Una vez llegados a este punto, acordamos una primera versión de nuestra planifi
 
 https://drive.google.com/drive/folders/1Bg-tzKg8DYIiRF1DeC7UJsK6MdQLOB0n
 
-ITERACIÓN 0
+**ITERACIÓN 0**
 
 El día 29 de octubre comenzaría la fase de Inicio. Queda definido un primer diagrama (v.1.0) de casos de uso:
 
 https://drive.google.com/open?id=1w7agZgVXM7MHFN_1Vr0zZwvT-VKr53bL
 
-ITERACIÓN 1
+**ITERACIÓN 1**
 
 El día 1 de noviembre comienza la fase de Elaboración. Se crea una nueva versión de planificación (v.1.1), pues consideramos que, puntualmente, un miembro del equipo pudiera suplir a otro en una tarea muy específica. Se da el caso entre Javier (Rec. 2) y Víctor (Rec. 4) con implementación (como se podrá apreciar). En ese espacio de tiempo quedan creados los diagramas de análisis y diseño, junto a una posterior codificación. Mediante GitHub, el coordinador asignó tareas:
 
@@ -64,7 +64,7 @@ VP (v.1.0.0): https://drive.google.com/open?id=1JDac6VwkRausXfY8H93n9gfGJKjIXnwb
 
 VP (v.1.0.1): https://drive.google.com/open?id=16BSthVIodFvlD8-L2oAIQBs7zj1kx69S
 
-ITERACIÓN 2
+**ITERACIÓN 2**
 
 El día 4/11/19 comienza esta segunda iteración, correspondiente al CDU 2 según la nombrada v.1.1 de nuestra planificación, asignándose tareas mediante GitHub. Se produce, además, una nueva reunión de grupo donde generamos nuestro primer documento hablando sobre procesos:
 
@@ -88,7 +88,7 @@ https://github.com/FernandoTorresp/MancheBit/commit/09044d11138294df6cbaf8ef1687
 
 VP (v.1.1): https://drive.google.com/open?id=1ihhU5-IOfCoHTNzH80aiQTkj1e7DAQKx
 
-ITERACIÓN 3
+**ITERACIÓN 3**
 
 Comienza el día 10/11/19 y se produce un cambio importante al inicio: La planificación es injusta y desequilibrada en cuanto a esfuerzos, por lo que se propone una nueva versión (v.1.2) donde se realiza un reparto equilibrado. La agenda nunca cambia. Queda generado un nuevo documento de procesos (v.1.1) mejorando el anterior realizado. Por supuesto, se produce la asignación de tareas mediante GitHub:
 
@@ -112,7 +112,7 @@ PD: Aunque puede leerse CDU 3, es incorrecto (error humano). La iteración 3 cor
 
 VP (v.1.2): https://drive.google.com/open?id=1BvlbBSZb5b1fJcgXHuoX3djEcU0x8paH
 
-ITERACIÓN 4
+**ITERACIÓN 4**
 
 En esta nueva iteración, al no haber implementado Maven con anterioridad, se solventó el problema con sumo cuidado (pos-reunión grupal). Por tanto, existe un commit extra donde incluímos múltiples módulos. Por supuesto, quedaron resueltas ciertas dependencias en la operación, las cuales se producen entre módulos. Por supuesto, no se obviaron el resto de quehaceres:
 
@@ -140,7 +140,7 @@ PD: Vuelve a existir un error humano al nombrar este commit. No es "Iteración 3
 
 VP (v.1.3): https://drive.google.com/open?id=1AMyFmBvTb4HKRjw0eWAT-la8cBLJhn-b
 
-ITERACIÓN 5
+**ITERACIÓN 5**
 
 Última iteración en Construcción, la cual trata el CDU 5. A la hora de implementar, se hace de forma incorrecta (no existe una rama específica, queda "master" afectada), por lo que se solventa deshaciendo lo propio y volviendo a crearlo ya en su lugar correspondiente. Por supuesto, se genera un commit en esta acción. Como siempre, asignación de tareas mediante GitHub:
 
@@ -162,7 +162,7 @@ https://github.com/FernandoTorresp/MancheBit/commit/49a282273324066f1654a028acb7
 
 VP (v.1.4): https://drive.google.com/open?id=1zc9gTVAuFZbLGK8qSSMX1kDtj34vyv5b
 
-ITERACIÓN 6
+**ITERACIÓN 6**
 
 Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El día 26/11/19 se produce una reunión de equipo donde se comienza esta memoria de proyecto. Se comienza a trabajar en el apartado de "Calidad". Además, se crean los archivos .jar a partir de toda la codificación realizada, terminando así el conjunto de iteraciones programado el día 28/11/19 sin lugar a retrasos.
 
@@ -170,7 +170,7 @@ Acta: https://drive.google.com/file/d/1uI9ECXZmuB_WaNBmS302LHJvbHlIQnL1/view
 
 Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc04c8a0ec1ac3654c14407edcf47a88843
 
-TESTING
+**_TESTING_**
 
 Estrategia en TestCliente.java (Rama TestVictor)
 
@@ -180,7 +180,7 @@ Estrategia en TestCredito.java (Rama TestFatima)
 
 Link documento: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
 
-ANEXO. REFLEXIONES
+_**ANEXO. REFLEXIONES**_
 
 Sobre todo, el hecho de aprender a trabajar de manera correcta ha sido, en parte, un escollo para el grupo. Es la primera vez que se ofrece una visión global de desarrollo de proyectos software en empresa, chocante sin duda en personas inexpertas.
 
