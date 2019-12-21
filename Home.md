@@ -188,6 +188,11 @@ Estrategia en TestCredito.java (Rama TestFatima)
 
 Link documento: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
 
+Estrategia en TestDebito.java (Rama TestJavier)
+
+Link documento: https://drive.google.com/open?id=1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8
+
+
 _**ANEXO. REFLEXIONES**_
 
 Sobre todo, el hecho de aprender a trabajar de manera correcta ha sido, en parte, un escollo para el grupo. Es la primera vez que se ofrece una visión global de desarrollo de proyectos software en empresa, chocante sin duda en personas inexpertas.
