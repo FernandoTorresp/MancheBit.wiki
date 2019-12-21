@@ -172,6 +172,12 @@ Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc
 
 **_TESTING_**
 
+Los resultados de los informes de Testing son:
+
+Surefire: https://drive.google.com/open?id=1QGZlCKmJKGV33xacMG7f8kA7K2AQSELL
+Jacoco (General): https://drive.google.com/open?id=13oR78ST_XH5J6-_uEVjlPxmQrBvt4dqj
+Jacoco (Carpeta model): https://drive.google.com/open?id=1FAQ04Sd1TQFU8BxTQBzmprrzyWg3Eayx
+
 Estrategia en TestCliente.java (Rama TestVictor)
 
 Link documento: https://drive.google.com/open?id=1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4
