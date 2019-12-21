@@ -24,9 +24,32 @@ ha considerado oportuna:
 - TestDebido.java: https://drive.google.com/file/d/1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8/view?usp=sharing
 - TestCuentaN.java: https://drive.google.com/file/d/1ZUnDv6mJ1C-0oWhewCP2SgQzEfWLqh1o/view?usp=sharing
 
+A continuación se procederá a especificar los test que fallaron en el proyecto Original y la solución propuesta en la versión Testing de forma detallada:
+⇢**TarjetaDebito.java:**
+- TarjetaBloqueadaException: Solucionado con el método testBloqueoDeTarjeta()
+- TokenInvalidoException: Solucionado con el método testTokenInvalido()
+- SaldoInsuficienteException: Solucionado con los métodos testCompraConTDSaldoInsuficiente(),
+  testSacarDineroConTDSaldoInsuficiente(), testRetiradaDebitoSinSaldo()
+- ImporteInvalidoException: Solucionado con los métodos  testCompraConTDImporteIncorrecto(), 
+  testSacarDineroConTDImporteIncorrecto() y testRetiradaDebitoSaldoIncorrecto()
+- PinInvalidoException: Solucionado con los métodos testCompraConTDPinIncorrecto(), testSacarDineroConTDPinIncorrecto(), 
+  testBloqueoDeTarjeta(), testCambiarPinInvalido() y testRetiradaDebitoPinInvalido()
 
+⇢**TarjetaCredito.java:**
+- ImporteInvalidoException: Solucionado con el método testFalloImporte()
+- PinInvalidoException: Solucionado con el método PinInvalido()
+- SaldoInsuficienteException: Solucionado con el método testCreditomenorImporte()
+- TarjetaBloqueadaException: Solucionado con el método testBloqueoDeTarjeta()
+- TokenInvalidoException: Solucionado con el método TestTokenInvalido()
+
+⇢**Cuenta.java:**
+- ClienteNoAutorizadoException: Solucionado con los métodos testClienteNoAutorizado(), testClienteNoAutorizado2(), testClienteNoAutorizado3() y testClienteNoAutorizado4()
+- ClienteNoEncontradoException: Solucionado con el método testClienteInexistente(), testClienteInexistente2()
+
+⇢**Cliente.java:**
+- Comprobación de los getters y setters: Realizada por los métodos testSetClientePairWise1(), estSetClientePairWise2(), estSetClientePairWise3() y getNombreApellidos()
+		
 
 ***
-
 
 [imagen1]: https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing
