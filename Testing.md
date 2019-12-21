@@ -6,7 +6,7 @@ Aquí se encuentran los enlaces para ver los resultados del Surefire y JaCoCo re
 - Surefire versión Original: https://drive.google.com/file/d/1F4XQ1h4_RYmsaI8weh_OdEMzYPD0WCQc/view?usp=sharing
 
 Como puede apreciarse, en la versión con nuestros test se han diseñado 43 test que han sido superados satisfactoriamente (Success rate 100%).
-De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredito, 6 a TestCuentaN, entre otros (ver _imagen 1_).
+De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredito, 6 a TestCuentaN, entre otros (ver _[imagen 1]_).
 En la versión original, sin embargo, solo hay realizado 14 test. 
 
 
@@ -29,4 +29,4 @@ ha considerado oportuna:
 ***
 
 
-imagen1: https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing
+[imagen1]: https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing
