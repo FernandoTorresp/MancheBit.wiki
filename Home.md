@@ -172,6 +172,9 @@ Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc
 
 TESTING
 
+Estrategia en TestCliente.java (Rama TestVictor)
+
+Link documento: https://drive.google.com/open?id=1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4
 
 ANEXO. REFLEXIONES
 
