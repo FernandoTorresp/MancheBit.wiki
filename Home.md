@@ -2,7 +2,7 @@ Bienvenido:
 
 A continuación, se expone en línea temporal, desde el inicio hasta el final, el desarrollo completo del proyecto "Talleres Fulano" realizado por nuestra empresa. Incluye enlaces a diagramas, VP, actas, commits y explicaciones pertinentes. Como extra, una conclusión reflexiva.
 
-_**EL INICIO**_
+**_**EL INICIO**_**
 
 La primera reunión de grupo se produce el día 07/10/19 y se realizó el acta correspondiente:
 
