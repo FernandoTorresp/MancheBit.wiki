@@ -170,30 +170,9 @@ Acta: https://drive.google.com/file/d/1uI9ECXZmuB_WaNBmS302LHJvbHlIQnL1/view
 
 Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc04c8a0ec1ac3654c14407edcf47a88843
 
-**_TESTING_**
 
-Los resultados de los informes de Testing son:
 
-Surefire: https://drive.google.com/open?id=1QGZlCKmJKGV33xacMG7f8kA7K2AQSELL
 
-Jacoco (General): https://drive.google.com/open?id=13oR78ST_XH5J6-_uEVjlPxmQrBvt4dqj
-
-Jacoco (Carpeta model): https://drive.google.com/open?id=1FAQ04Sd1TQFU8BxTQBzmprrzyWg3Eayx
-
-Para la realización del Testing, cada integrante del equipo ha realizado las pruebas sobre una clase diferente, creando una clase específica para ello en una rama propia sin modificar nada externo. Cada integrante ha seguido la estrategia que
-ha considerado oportuna:
-
-Estrategia en TestCliente.java (Rama TestVictor)
-
-Link documento: https://drive.google.com/open?id=1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4
-
-Estrategia en TestCredito.java (Rama TestFatima)
-
-Link documento: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
-
-Estrategia en TestDebito.java (Rama TestJavier)
-
-Link documento: https://drive.google.com/open?id=1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8
 
 
 **_MANTENIMIENTO_**
