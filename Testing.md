@@ -20,7 +20,7 @@ Además, atendiendo al informe de cobertura Jacoco se observa que hemos alcanzad
 Para la realización del Testing, cada integrante del equipo ha realizado las pruebas sobre una clase diferente, creando una clase específica para ello en una rama propia sin modificar nada externo. Cada integrante ha seguido la estrategia que
 ha considerado oportuna:
 - TestCliente.java: https://drive.google.com/file/d/1YrnVvTy94SoaUfbzXehKx9P-Ti5DBVf4/view?usp=sharing
-- TestCredito.java: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
+- TestCredito.java: https://drive.google.com/file/d/1kqeB7ms6hlFHsQj6jfEKcI4pN19zVZph/view?usp=sharing
 - TestDebido.java: https://drive.google.com/file/d/1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8/view?usp=sharing
 - TestCuentaN.java: https://drive.google.com/file/d/1ZUnDv6mJ1C-0oWhewCP2SgQzEfWLqh1o/view?usp=sharing
 
