@@ -169,7 +169,7 @@ Fase de Transición una vez concluidas las 5 iteraciones en Construcción. El d�
 Acta: https://drive.google.com/file/d/1uI9ECXZmuB_WaNBmS302LHJvbHlIQnL1/view
 
 Commit Iteración 6: https://github.com/FernandoTorresp/MancheBit/commit/935bfcc04c8a0ec1ac3654c14407edcf47a88843
-----------------------------------
+
 TESTING
 
 Estrategia en TestCliente.java (Rama TestVictor)
