@@ -3,8 +3,7 @@ Primero, se ha realizado el mvn site:site y, posteriormente se ha observado en l
 Aquí se encuentran los enlaces para ver los resultados del Surefire y JaCoCo respectivamente:
 - Surefire: https://drive.google.com/file/d/1QGZlCKmJKGV33xacMG7f8kA7K2AQSELL/view
 Como puede apreciarse, se han diseñado 43 test que han sido superados satisfactoriamente. 
-De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredito...
-![](https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing)
+De los totales, 13 se deben a la clase TestDebido, 8 a TestCuenta, 6 a TestCredito, 6 a TestCuentaN, entre otros (ver imagen 1).
 
 
 - JaCoCo general: https://drive.google.com/file/d/13oR78ST_XH5J6-_uEVjlPxmQrBvt4dqj/view
@@ -16,3 +15,6 @@ ha considerado oportuna:
 - TestCredito.java: https://drive.google.com/file/d/1PuguM24D2uIFChqJIbMqgFmm5_tlCXf7/view?usp=sharing
 - TestDebido.java: https://drive.google.com/file/d/1Ag5YR8BmzMOH8OvF3vyVyvRDxTpo29_8/view?usp=sharing
 - TestCuentaN.java: https://drive.google.com/file/d/1ZUnDv6mJ1C-0oWhewCP2SgQzEfWLqh1o/view?usp=sharing
+
+
+imagen1: https://drive.google.com/file/d/1pV9zIPAli6cO--Gyxxo4ePGN-Qg1O-3R/view?usp=sharing
